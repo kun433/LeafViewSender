@@ -10,6 +10,23 @@ A Leaf / Paper **1.21.11** plugin that only sends what a player can actually see
 
 ---
 
+## ⚠️ Disclaimer
+
+This plugin is provided **as is, without any warranty**. The author is not responsible for any damage or data loss caused by its use.
+
+This plugin works by **intercepting and dropping packets** on the server's network pipeline, a low-level behavior that does not exist in vanilla. Although the plugin includes startup self-checks and degrades safely when its environment does not match, misconfiguration, a server version mismatch, or an unexpected bug may still cause:
+
+- visual anomalies (missing terrain, holes, ghost blocks);
+- client disconnects or kicks;
+- incorrect or missing block/block-entity updates, leading to **data inconsistencies between client and server**; and in the worst case,
+- **corruption of world/save data** or other server files.
+
+**Before installing, updating, or changing the configuration, back up your world folder and other important data.** Test on a dedicated test server (or a throwaway world) before rolling out to production, and give admins the `leafviewsender.bypass` permission while validating.
+
+Use it at your own risk.
+
+---
+
 ## 1. What it does
 
 Downstream waste comes in layers, so the plugin ships three independently switchable paths.
